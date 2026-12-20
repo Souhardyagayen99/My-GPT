@@ -1,0 +1,25 @@
+{
+  "name": "gpt_model",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "s2ag",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx .\\src\\responses.ts",
+    "web": "tsx .\\src\\server.ts",
+    "dev": "tsx watch .\\src\\server.ts",
+    "test": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "node": "^27.0.0-alpha.0.4.0",
+    "openai": "^7.77.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
